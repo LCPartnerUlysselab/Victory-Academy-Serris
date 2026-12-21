@@ -1,0 +1,8 @@
+{
+  "name": "Victory Academy — Club de Boxe, Fitness & Préparation Physique à Serris",
+  "description": "Club de boxe anglaise, kickboxing, boxe sans contact, Cross Training, HYROX, Lady Strike et Boxin'Kids à Serris – Val d'Europe. Réservez votre séance d'essai gratuite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
